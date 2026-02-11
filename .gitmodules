@@ -1,0 +1,12 @@
+[submodule "mink"]
+	path = mink
+	url = https://github.com/kevinzakka/mink.git
+[submodule "dex_vla/dexvla"]
+	path = dex_vla/dexvla
+	url = https://github.com/itsmevjnk/DexVLA.git
+[submodule "mujoco"]
+	path = mujoco
+	url = https://github.com/google-deepmind/mujoco.git
+[submodule "openvla"]
+	path = openvla
+	url = https://github.com/openvla/openvla.git
